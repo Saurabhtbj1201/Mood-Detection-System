@@ -10,9 +10,9 @@
 [![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)](https://opencv.org/)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
-[![GitHub Stars](https://img.shields.io/github/stars/Saurabhtbj1201/mood?style=for-the-badge)](https://github.com/Saurabhtbj1201/mood/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/Saurabhtbj1201/mood?style=for-the-badge)](https://github.com/Saurabhtbj1201/mood/network)
-[![GitHub Issues](https://img.shields.io/github/issues/Saurabhtbj1201/mood?style=for-the-badge)](https://github.com/Saurabhtbj1201/mood/issues)
+[![GitHub Stars](https://img.shields.io/github/stars/Saurabhtbj1201/Mood-Detection-System?style=for-the-badge)](https://github.com/Saurabhtbj1201/Mood-Detection-System/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/Saurabhtbj1201/Mood-Detection-System?style=for-the-badge)](https://github.com/Saurabhtbj1201/Mood-Detection-System/network)
+[![GitHub Issues](https://img.shields.io/github/issues/Saurabhtbj1201/Mood-Detection-System?style=for-the-badge)](https://github.com/Saurabhtbj1201/Mood-Detection-System/issues)
 
 </div>
 
@@ -221,8 +221,8 @@ Trainable params: 2,489,095
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/Saurabhtbj1201/mood.git
-   cd mood
+   git clone https://github.com/Saurabhtbj1201/Mood-Detection-System.git
+   cd Mood-Detection-System
    ```
 
 2. **Create Virtual Environment** (Recommended)
